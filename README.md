@@ -35,3 +35,6 @@ npm run build
 - React
 - Vite
 - CSS
+  
+## Output
+<img width="1910" height="823" alt="image" src="https://github.com/user-attachments/assets/7d5841e4-8f81-4d86-b6c5-dbb9012c437a" />
